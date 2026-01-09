@@ -3,6 +3,10 @@ Professional Web Scraper for JavaScript-Heavy Websites
 Scrapes skincare products from Qudo Beauty and exports to Excel
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import time
 import pandas as pd
 from selenium import webdriver
